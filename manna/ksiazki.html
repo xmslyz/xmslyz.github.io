@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manna – Jak zrobić własną książkę</title>
+<meta name="description" content="Jak przygotować własną książkę do Biblioteki w Mannie: przykłady, nagłówek, rozdziały, przypisy i gotowy szablon.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+h3 { font-size: 16px; margin: 18px 0 4px; color: var(--accent); }
+pre { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+  font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0; }
+th, td { border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; padding: 7px 8px 7px 0; }
+li { margin: 5px 0; }
+.key { border-left: 4px solid var(--accent); padding: 2px 14px; margin: 14px 0; }
+td.c { white-space: nowrap; padding-right: 18px; }
+.sw { display: inline-block; width: 14px; height: 20px; border-radius: 2px 4px 4px 2px; vertical-align: -5px; margin-right: 8px; }
+.new { font-size: 13px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; white-space: nowrap; }
+.down a { display: inline-block; border: 1px solid var(--accent); border-radius: 999px; padding: 3px 14px; margin: 3px 6px 3px 0; text-decoration: none; font-size: 15px; }
+button.copy { font: inherit; font-size: 15px; padding: 2px 14px; border-radius: 999px; border: 1px solid var(--accent); background: none; color: var(--accent); cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><strong>Manna Sacerdotalis</strong></header>
+<nav class="lang"><a href="https://xmslyz.github.io/manna/">Manna</a><a href="https://xmslyz.github.io/manna/wsparcie.html#pl">Pomoc</a><a href="https://xmslyz.github.io/manna/zmiany.html#pl">Historia zmian</a></nav>
+
+<h1>Jak zrobić własną książkę</h1>
+<p>Do Biblioteki w Mannie możesz dodać własne książki: konferencje, kazania, rozważania, notatki do rekolekcji. Wystarczy zwykły plik tekstowy. Nie trzeba konta ani internetu w aplikacji, a Manna niczego nigdzie nie wysyła.</p>
+<div class="key">
+<p><strong>Wszystko, co Manna ma wiedzieć o książce, jest w pliku:</strong> tytuł, autor, kolor okładki, półka. Przy wczytywaniu Manna o nic nie pyta. Żeby coś zmienić, popraw plik i wgraj go jeszcze raz (<a href="#poprawianie">jak to zrobić, by nie powstała druga kopia</a>).</p>
+</div>
+<p class="muted">Opis dotyczy iPhone’a i iPada. To, co ma znaczek <span class="new">wkrótce</span>, pojawi się w jednej z następnych wersji. Możesz wpisać te pola już teraz: wersja 1.7 i starsze po prostu je pominą.</p>
+
+<section>
+<h2>Spis treści</h2>
+<ol>
+<li><a href="#pierwsza">Pierwsza książka w pięć minut</a></li>
+<li><a href="#rozdzialy">Książka z rozdziałami</a></li>
+<li><a href="#naglowek">Nagłówek: wszystkie pola</a></li>
+<li><a href="#tekst">Tekst: śródtytuły, punkty, przypisy, cytaty</a></li>
+<li><a href="#okladka">Okładka</a></li>
+<li><a href="#katalog">Porządek na półce</a></li>
+<li><a href="#wgranie">Wgranie, poprawianie, usuwanie</a></li>
+<li><a href="#bledy">Najczęstsze błędy</a></li>
+<li><a href="#prawa">Skąd wolno brać teksty</a></li>
+<li><a href="#szablon">Szablon do pobrania</a></li>
+</ol>
+</section>
+
+<section id="pierwsza">
+<h2>1. Pierwsza książka w pięć minut</h2>
+<ol>
+<li>Na komputerze otwórz najprostszy edytor tekstu.</li>
+<li>Wklej poniższe i zapisz jako <strong>zwykły tekst</strong> (kodowanie UTF-8) pod nazwą <code>pierwsza-ksiazka.txt</code>. Końcówka <code>.md</code> działa tak samo.</li>
+<li>Prześlij plik na telefon, np. przez AirDrop, i wybierz Mannę. Można też wczytać go w Mannie: <strong>Ustawienia → Importuj własne treści… → Pliki…</strong></li>
+<li>Otwórz <strong>Bibliotekę → Książki</strong>.</li>
+</ol>
+<pre id="p1">---
+tytuł: Stopnie doskonałości (wybrane)
+autor: św. Jan od Krzyża
+kolor: brązowy
+półka: Książki
+---
+
+5. Dla żadnego zajęcia nie porzucać modlitwy myślnej, która jest pokarmem duszy.
+
+6. Nie opuszczać rachunku sumienia z powodu zajęć, a za każde uchybienie wykonać jakąś pokutę.
+
+7. Odczuwać wielki ból z powodu każdej straconej chwili albo takiej, która mija bez miłowania Boga.
+
+8. We wszystkich rzeczach, wzniosłych i niskich, niech ma za cel Boga, bo inaczej nie będzie wzrastał w doskonałości i zasłudze.</pre>
+<p><button class="copy" data-copy="p1">Kopiuj</button></p>
+<p class="down"><a href="przyklady/pierwsza-ksiazka.md" download>Pobierz ten plik</a></p>
+<p>Trzy rzeczy do zapamiętania:</p>
+<ul>
+<li>Część między dwiema liniami <code>---</code> to <strong>nagłówek</strong>: opis książki. Musi stać na samym początku pliku.</li>
+<li><strong>Pusta linia</strong> rozdziela akapity. Samo przejście do nowej linii ich nie rozdziela.</li>
+<li><code>5. </code> na początku akapitu to <strong>numer punktu</strong>. Manna pokaże go na marginesie.</li>
+</ul>
+<p class="muted">Tekst: św. Jan od Krzyża, „Stopnie doskonałości”, przekład z Biblioteki Manny.</p>
+</section>
+
+<section id="rozdzialy">
+<h2>2. Książka z rozdziałami</h2>
+<p>Każdy rozdział to <strong>osobny plik</strong>. Manna sama złoży je w jedną książkę, gdy pliki mają:</p>
+<ul>
+<li>ten sam <code>skrót</code> (krótki znak książki, np. <code>PRZYKLAD</code>),</li>
+<li>pole <code>nr</code> z numerem rozdziału,</li>
+<li>tę samą półkę.</li>
+</ul>
+<p>Muszą być co najmniej dwa takie pliki. Tytuł piszesz tak: <strong>tytuł książki, długa kreska ze spacjami, tytuł rozdziału</strong>.</p>
+<pre>---
+skrót: PRZYKLAD
+nr: 2
+tytuł: Przestrogi i rady — Cztery rady dla zakonnika
+autor: św. Jan od Krzyża
+kolor: brązowy
+półka: Książki
+---</pre>
+<p>Długa kreska to nie zwykły minus. Możesz ją skopiować: <code id="dash">—</code> <button class="copy" data-copy="dash">Kopiuj</button><br>
+Na iPhonie i iPadzie: przytrzymaj klawisz minusa. Na komputerze Apple: Option + Shift + minus.</p>
+<ul>
+<li>Rozdziały idą według <code>nr</code>: 1, 2, … 10. Można wstawić <code>2a</code> między 2 i 3.</li>
+<li>Tytuł książki Manna bierze z rozdziału o najniższym numerze. Dlatego wszędzie pisz go tak samo.</li>
+<li>Nazwa pliku nie ustala kolejności, ale musi być <strong>niepowtarzalna</strong>, np. <code>przyklad-przestrogi-01.md</code>, a nie <code>01.md</code>.</li>
+</ul>
+<h3>Przykład: trzy rozdziały</h3>
+<p>Św. Jan od Krzyża: Przestrogi (przeciw światu), Cztery rady, Stopnie doskonałości. Teksty i przypisy słowo w słowo z Biblioteki Manny.</p>
+<p class="down"><a href="przyklady/przyklad-ksiazka.zip" download>Cała książka (folder w .zip)</a><a href="przyklady/ksiazka-przyklad/przyklad-przestrogi-01.md" download>Rozdział 1</a><a href="przyklady/ksiazka-przyklad/przyklad-przestrogi-02.md" download>Rozdział 2</a><a href="przyklady/ksiazka-przyklad/przyklad-przestrogi-03.md" download>Rozdział 3</a></p>
+<p>Plik .zip najpierw rozpakuj (stuknij go w telefonie), potem w Mannie wybierz <strong>Folder…</strong> i wskaż rozpakowany folder.</p>
+</section>
+
+<section id="naglowek">
+<h2>3. Nagłówek: wszystkie pola</h2>
+<p>Jedno pole w jednej linii: nazwa, dwukropek, treść. <strong>Bez cudzysłowów</strong> (zostałyby w tytule). Żadne pole nie jest obowiązkowe, ale bez nagłówka plik trafi do Pism pod swoją nazwą.</p>
+<table>
+<tr><th>Pole</th><th>Co daje</th><th>Gdy go brak</th></tr>
+<tr><td><code>tytuł</code></td><td>Tytuł. W książce: <code>Książka — Rozdział</code>.</td><td>Nazwa pliku (znak <code>_</code> staje się spacją).</td></tr>
+<tr><td><code>autor</code> <span class="new">wkrótce</span></td><td>Autor na okładce. Wystarczy w jednym pliku książki. Zobacz <a href="#okladka">Okładka</a>.</td><td>Okładka bez autora.</td></tr>
+<tr><td><code>kolor</code> <span class="new">wkrótce</span></td><td>Kolor okładki z listy. Wystarczy w jednym pliku książki. Zobacz <a href="#okladka">Okładka</a>.</td><td>Okładka grafitowa.</td></tr>
+<tr><td><code>półka</code></td><td><code>Książki</code>, <code>Dokumenty</code> albo <code>Pisma</code>.</td><td>Nazwa folderu, jeśli to jedna z tych trzech; inaczej Pisma.</td></tr>
+<tr><td><code>skrót</code></td><td>Łączy rozdziały w książkę; pozwala odsyłać do punktów.</td><td>Każdy plik osobno.</td></tr>
+<tr><td><code>nr</code></td><td>Numer rozdziału: <code>1</code>, <code>2a</code>, <code>10</code>.</td><td>Plik nie wchodzi do książki.</td></tr>
+<tr><td><code>rodzaj: meta</code></td><td>Przedmowa, wstęp, posłowie: osobno, poza kolejnością czytania. Daj też <code>nr</code>.</td><td>Zwykły rozdział.</td></tr>
+<tr><td><code>tagi</code></td><td>Tematy rozdziału, po przecinku: <code>[modlitwa, kapłaństwo]</code>.</td><td>Bez tematów.</td></tr>
+<tr><td><code>źródło</code></td><td>Skąd jest tekst. Widać je pod tytułem.</td><td>Nic.</td></tr>
+<tr><td><code>język</code></td><td>Język Lektora: <code>pl</code>, <code>es</code>, <code>la</code>. Pisz skrót, nie słowo „polski”.</td><td>Manna próbuje rozpoznać sama.</td></tr>
+<tr><td><code>źródło książki</code> <span class="new">wkrótce</span></td><td>Jedno źródło dla całej książki, na spisie rozdziałów. Wystarczy w jednym pliku. Pola <code>źródło</code> w rozdziałach nie są wtedy pokazywane.</td><td>Źródło przy każdym rozdziale.</td></tr>
+<tr><td><code>tłumacz</code> <span class="new">wkrótce</span></td><td>Podpis rozdziału innego tłumacza, gdy książka ma <code>źródło książki</code>.</td><td>Nic.</td></tr>
+<tr><td><code>wiersze: tak</code> <span class="new">wkrótce</span></td><td>Każda linia zostaje osobno (psalmy, hymny).</td><td>Linie jednego akapitu łączą się.</td></tr>
+</table>
+</section>
+
+<section id="tekst">
+<h2>4. Tekst: śródtytuły, punkty, przypisy, cytaty</h2>
+<pre># Duży śródtytuł
+
+## Mniejszy śródtytuł
+
+### Najmniejszy śródtytuł
+
+1. Pierwszy punkt.[^1]
+
+Ten akapit nadal należy do punktu 1.
+
+2. Drugi punkt z *kursywą* i **pogrubieniem**.
+
+> Cytat albo uwaga: mniejsze litery i kreska z boku.
+
+- wyliczenie
+- drugie
+
+a) podpunkt
+b) drugi podpunkt
+
+[^1]: Treść przypisu.
+    Dalszy ciąg przypisu: linia wcięta czterema spacjami.</pre>
+<h3>Śródtytuły i spis treści</h3>
+<p>Linie zaczynające się od <code>#</code> to śródtytuły. Gdy są w rozdziale co najmniej dwa, pojawia się przycisk spisu treści. Śródtytuły <strong>nie tworzą osobnych rozdziałów</strong>: rozdział to osobny plik.</p>
+<h3>Punkty</h3>
+<ul>
+<li>Numer, kropka, spacja na początku akapitu. Między punktami zostaw pustą linię, inaczej się skleją.</li>
+<li>Wszystko po punkcie należy do niego, aż do następnego numeru albo śródtytułu.</li>
+<li>Uwaga na daty: akapit zaczynający się od „1918. Rok…” zostanie punktem numer 1918.</li>
+<li>Odesłanie: napisane gdzie indziej „PRZYKLAD 5” (skrót i numer) staje się odnośnikiem do tego punktu.</li>
+</ul>
+<h3>Przypisy</h3>
+<p>W tekście <code>[^1]</code>, a na końcu pliku <code>[^1]: treść</code>. Zamiast liczby może być inny znak, byle bez spacji. W każdym pliku przypisy liczysz od nowa. W aplikacji stukasz czerwony znacznik i czytasz przypis.</p>
+<h3>Wiersze i modlitwy <span class="new">wkrótce</span></h3>
+<ul>
+<li>Znak <code>\</code> na końcu linii łamie wiersz.</li>
+<li><code>℣.</code> i <code>℟.</code> na początku linii zaczynają nową linię.</li>
+<li>Sama linia <code>---</code> albo <code>***</code> w środku tekstu daje poziomą kreskę.</li>
+</ul>
+<h3>Czego nie ma</h3>
+<p>Obrazków w tekście, tabel, podkreśleń, kolorowego tekstu i własnej czcionki. Wielkość i krój liter każdy czytelnik ustawia u siebie.</p>
+</section>
+
+<section id="okladka">
+<h2>5. Okładka <span class="new">wkrótce</span></h2>
+<p>Okładki nie rysujesz i nie wgrywasz obrazka. <strong>Manna sama robi ją z autora i tytułu</strong>, dzięki czemu półka wygląda jednolicie.</p>
+<p><strong>Autora, tytuł i kolor wpisujesz w pliku książki.</strong> Manna o nic nie pyta przy wczytywaniu. Wszystko, co Manna ma wiedzieć o książce, jest w pliku; żeby coś zmienić, popraw plik i wgraj go jeszcze raz.</p>
+<pre>tytuł: Przestrogi i rady — Przeciw światu
+autor: św. Jan od Krzyża
+kolor: brązowy</pre>
+<p>Autor i kolor wystarczą w jednym pliku książki, najlepiej w pierwszym rozdziale. Tytuł książki pisz tak samo we wszystkich.</p>
+<h3>Ile się zmieści</h3>
+<table>
+<tr><th>Co</th><th>Zalecana długość</th></tr>
+<tr><td>Tytuł książki (część przed długą kreską)</td><td>do 45 znaków razem ze spacjami, jedno słowo do 12 liter</td></tr>
+<tr><td>Autor</td><td>do 28 znaków, jedno słowo do 18 liter</td></tr>
+</table>
+<p>Dłuższy tytuł Manna napisze mniejszymi literami, a gdy i to nie wystarczy, zakończy go wielokropkiem.</p>
+<h3>Kolory</h3>
+<p>W Mannie kolor mówi, jakiego rodzaju jest książka. Możesz trzymać się tego podziału albo ułożyć własny. Nazwę wpisz dokładnie tak jak w tabeli.</p>
+<table>
+<tr><th>Kolor</th><th>W książkach Manny</th></tr>
+<tr><td class="c"><span class="sw" style="background:#7A1F2B"></span><code>bordo</code></td><td>dla kapłanów</td></tr>
+<tr><td class="c"><span class="sw" style="background:#1E4D55"></span><code>morski</code></td><td>rozmyślania</td></tr>
+<tr><td class="c"><span class="sw" style="background:#5A3A1F"></span><code>brązowy</code></td><td>życie duchowe</td></tr>
+<tr><td class="c"><span class="sw" style="background:#3C3F4A"></span><code>grafitowy</code></td><td>przygotowanie na śmierć; także każda książka bez pola <code>kolor</code></td></tr>
+<tr><td class="c"><span class="sw" style="background:#1F2F5A"></span><code>granat</code></td><td>wolny</td></tr>
+<tr><td class="c"><span class="sw" style="background:#2F5D3A"></span><code>zielony</code></td><td>wolny</td></tr>
+<tr><td class="c"><span class="sw" style="background:#4A2545"></span><code>fioletowy</code></td><td>wolny</td></tr>
+</table>
+<h3>Jak skrócić długi tytuł</h3>
+<p>Tytuł ze starej książki:</p>
+<pre>Przestrogi, które powinien mieć zawsze przed oczami ten, kto chce być prawdziwym zakonnikiem i szybko dojść do doskonałości</pre>
+<p>Dobrze na okładkę (przed długą kreską):</p>
+<pre>tytuł: Przestrogi — Przeciw światu
+autor: św. Jan od Krzyża</pre>
+<p>Zostaje słowo, po którym książkę się rozpoznaje, a autora nie powtarzasz w tytule. Pełny tytuł nie ginie: wpisz go na początku pierwszego rozdziału.</p>
+<pre># Przestrogi
+
+*które powinien mieć zawsze przed oczami ten, kto chce być prawdziwym zakonnikiem i szybko dojść do doskonałości*</pre>
+</section>
+
+<section id="katalog">
+<h2>6. Porządek na półce</h2>
+<h3>Półki</h3>
+<p>Trzy: <strong>Książki</strong> (dłuższe całości z rozdziałami), <strong>Dokumenty</strong> (teksty Kościoła z numeracją), <strong>Pisma</strong> (homilie, listy, artykuły, notatki). Pozycje stoją według tytułu.</p>
+<h3>Autorzy <span class="new">wkrótce</span></h3>
+<p>Autor, który ma co najmniej dwie książki, dostaje własną półkę. Pozostali stoją razem jako „Inni autorzy”. Dlatego nazwisko pisz w każdej książce tak samo: „J. Kowalski” i „Jan Kowalski” to dwie różne półki.</p>
+<h3>Tematy (pole <code>tagi</code>)</h3>
+<p>Na górze półki tematy są przyciskami, które ograniczają listę. W jednej z następnych wersji zastąpi je w Książkach pole „Szukaj tematu”, które pokaże od razu właściwe rozdziały. Używaj kilku i pisz je zawsze tak samo: „pokusa” i „pokusy” to dwa różne tematy. Wyszukiwarka w Bibliotece przeszukuje także Twoje książki.</p>
+<h3>Skrót</h3>
+<ul>
+<li>Krótki i własny, np. inicjały i rok: <code>JK-REK27</code>.</li>
+<li><strong>Nie używaj <code>AV</code>, <code>CS</code>, <code>MVS</code>, <code>SC</code></strong>: to skróty książek wbudowanych. Twój rozdział o takim samym skrócie i numerze po prostu się nie pokaże.</li>
+</ul>
+<h3>Nazwy plików</h3>
+<ul>
+<li>Wzór: <code>skrot-01-o-modlitwie.md</code>. Numery z zerem z przodu (01, 02) ułatwią porządek w folderze.</li>
+<li>Dwa pliki o tej samej nazwie: nowszy <strong>zastępuje</strong> starszy, nawet gdy to inna książka.</li>
+<li>Nie zaczynaj nazwy od <code>_</code> ani od kropki: takiego pliku Manna nie pokaże. Możesz tak oznaczać brudnopisy.</li>
+</ul>
+<h3>Dla zaawansowanych: modlitewnik <span class="new">wkrótce</span></h3>
+<p>Z książki z rozdziałami (wspólny <code>skrót</code> i <code>nr</code>, co najmniej dwa pliki) można zrobić modlitewnik. Pojawi się w <strong>Bibliotece → Modlitwy</strong>.</p>
+<table>
+<tr><th>Pole</th><th>Co daje</th></tr>
+<tr><td><code>modlitewnik: tak</code></td><td>Książka jest modlitewnikiem.</td></tr>
+<tr><td><code>część: Rano</code></td><td>Grupa w spisie.</td></tr>
+<tr><td><code>seria: litania</code> i <code>dzień: 1</code></td><td>Pliki jednej serii to jedna pozycja z tekstem na dziś. 1 to niedziela, 7 to sobota.</td></tr>
+<tr><td><code>msza: tak</code></td><td>W sobotę ze Mszą wieczorną seria otwiera niedzielę.</td></tr>
+<tr><td><code>[słowa](manna-doc:nazwa-pliku)</code> w tekście</td><td>Odnośnik do innego pliku (nazwa bez końcówki) albo do serii.</td></tr>
+</table>
+</section>
+
+<section id="wgranie">
+<h2>7. Wgranie, poprawianie, usuwanie</h2>
+<h3>Wgranie na iPhone’a i iPada</h3>
+<ul>
+<li><strong>Pliki:</strong> Ustawienia → Importuj własne treści… → Pliki… (można zaznaczyć kilka naraz).</li>
+<li><strong>Folder:</strong> Ustawienia → Importuj własne treści… → Folder…. Wejdź do folderu, nie otwieraj plików i stuknij „Otwórz” u góry. Pliki w środku są wyszarzone i tak ma być.</li>
+<li><strong>AirDrop albo „Otwórz w…”:</strong> wybierz Mannę.</li>
+<li>Jeśli telefon nie proponuje Manny, zmień końcówkę pliku na <code>.manna</code>. Treść zostaje ta sama.</li>
+</ul>
+<p>Po wczytaniu Manna pokazuje, ile pozycji dodała i na które półki.</p>
+<p>Podfolder o nazwie <code>Książki</code>, <code>Dokumenty</code> albo <code>Pisma</code> wskazuje półkę. Pole <code>półka</code> w pliku ma pierwszeństwo przed folderem.</p>
+<h3 id="poprawianie">Poprawianie: nowa wersja zamiast starej</h3>
+<p>W aplikacji nie da się edytować tekstu. Popraw plik i wgraj go jeszcze raz. Manna <strong>zastąpi</strong> starą wersję, gdy:</p>
+<ul>
+<li>nazwa pliku jest <strong>ta sama</strong>, razem z końcówką (<code>.md</code> i <code>.txt</code> to dla Manny dwa różne pliki),</li>
+<li>i jeśli wgrywałeś go z folderu o nazwie <code>Książki</code>, <code>Dokumenty</code> albo <code>Pisma</code>, wgrywasz go znów z takiego samego folderu. Folder o innej nazwie i pojedynczy plik liczą się tak samo.</li>
+</ul>
+<p>W przeciwnym razie powstanie <strong>druga kopia</strong>, także w środku jednej książki (ten sam rozdział dwa razy). Wtedy usuń książkę i wgraj ją od nowa.</p>
+<p>Usunięcie pliku na komputerze nie usuwa go z telefonu: stary rozdział zostaje.</p>
+<h3>Usuwanie</h3>
+<p>Na półce przesuń pozycję w lewo, stuknij „Usuń” i potwierdź. Książka znika ze wszystkimi rozdziałami. <strong>Pojedynczego rozdziału nie można usunąć.</strong></p>
+<h3>Zachowaj pliki u siebie</h3>
+<p>Kopia ustawień Manny <strong>nie obejmuje</strong> Twoich książek. Przy zmianie telefonu wczytaj je jeszcze raz.</p>
+</section>
+
+<section id="bledy">
+<h2>8. Najczęstsze błędy</h2>
+<table>
+<tr><th>Co widzisz</th><th>Przyczyna i rada</th></tr>
+<tr><td>Nagłówek widać w tekście, tytułem jest nazwa pliku</td><td>Przed pierwszym <code>---</code> coś stoi (choćby pusta linia), brak zamykającego <code>---</code> albo program zamienił minusy na długą kreskę. Muszą być zwykłe minusy.</td></tr>
+<tr><td>„Nie rozpoznano pliku” albo „Pominięto”</td><td>Plik z edytora dokumentów (.docx, .rtf, .pdf). Zapisz jako zwykły tekst .txt.</td></tr>
+<tr><td>Plik .txt pominięty</td><td>Złe kodowanie (kłopot z polskimi literami). Zapisz w UTF-8.</td></tr>
+<tr><td>Rozdziały stoją osobno</td><td>Brak <code>nr</code>, różny <code>skrót</code>, różne półki albo jest tylko jeden rozdział.</td></tr>
+<tr><td>Rozdział widać dwa razy</td><td>Wgrany ponownie pod inną nazwą, z inną końcówką albo z innego folderu półki. <a href="#poprawianie">Jak poprawiać</a>.</td></tr>
+<tr><td>Tytułem książki jest tytuł rozdziału z kreską</td><td>Zwykły minus zamiast długiej kreski <code>—</code>.</td></tr>
+<tr><td>Brakuje rozdziału</td><td>Dwa pliki o tej samej nazwie, skrót jak w książce wbudowanej albo nazwa zaczyna się od <code>_</code>.</td></tr>
+<tr><td>Punkty zlały się w jeden</td><td>Brak pustej linii między nimi.</td></tr>
+<tr><td><code>[^1]</code> widać, ale przypis się nie otwiera</td><td>Brak linii <code>[^1]: treść</code> albo spacja w nawiasie.</td></tr>
+<tr><td>Lektor czyta z obcym akcentem</td><td>Dodaj <code>język: pl</code>.</td></tr>
+</table>
+<p>Najpierw wczytaj <strong>jeden rozdział</strong> i zobacz, jak wygląda. Potem resztę.</p>
+</section>
+
+<section id="prawa">
+<h2>9. Skąd wolno brać teksty</h2>
+<ul>
+<li><strong>Twoje własne teksty</strong>: możesz ich używać bez ograniczeń.</li>
+<li><strong>Domena publiczna</strong>: w Polsce na ogół dzieła, których autor zmarł ponad 70 lat temu. <strong>Przekład ma osobne prawa</strong>: dawny autor i nowy tłumacz to dwie różne sprawy.</li>
+<li><strong>Nowe książki, przekłady, komentarze i dokumenty</strong> zwykle są chronione, także gdy leżą w internecie. Podobnie księgi liturgiczne i przekłady Pisma Świętego.</li>
+<li>Zanim dasz komuś swój plik, upewnij się, że masz prawo go udostępnić. W razie wątpliwości zapytaj wydawcę.</li>
+<li>Wpisuj <code>źródło</code>: autor, tytuł, wydanie, rok, tłumacz.</li>
+</ul>
+<p class="muted">To praktyczne wskazówki, nie porada prawna.</p>
+</section>
+
+<section id="szablon">
+<h2>10. Szablon do pobrania</h2>
+<p>Folder z trzema plikami: wstęp i dwa rozdziały. Pola tytułu, autora i koloru są już wpisane. Podmień je i tekst, we wszystkich plikach wpisz <strong>ten sam, swój skrót</strong>, zmień nazwy plików na własne i wczytaj cały folder.</p>
+<p class="down"><a href="przyklady/szablon-ksiazki.zip" download>Pobierz szablon (.zip)</a><a href="przyklady/szablon/moja-ksiazka-01.md" download>Sam rozdział</a></p>
+<p>Pytania i uwagi: <a href="mailto:mannasacerdotalis@icloud.com">mannasacerdotalis@icloud.com</a>.</p>
+</section>
+<footer>© 2027 Maciej Słyż</footer>
+</main>
+<script>
+document.querySelectorAll('button.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var el = document.getElementById(b.dataset.copy);
+    var done = function () { b.textContent = 'Skopiowane'; setTimeout(function () { b.textContent = 'Kopiuj'; }, 1500); };
+    if (navigator.clipboard) navigator.clipboard.writeText(el.textContent).then(done);
+  });
+});
+</script>
+</body>
+</html>
